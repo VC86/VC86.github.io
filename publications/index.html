@@ -9,6 +9,14 @@
   <meta property="og:description" content="Publications by Valerio Cambareri on computational imaging, depth sensing, 3D vision and compressed sensing.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vc86.github.io/publications/">
+  <meta property="og:image" content="https://vc86.github.io/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Valerio Cambareri, Principal Software Engineer at Sony Depthsensing Solutions">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -33,6 +41,7 @@
         <h3><a href="https://arxiv.org/abs/2609.32711">ProDyGS: Dynamic Gaussian Splatting from a Single Static Monocular Camera</a></h3>
         <p class="authors">Ugo Leone Cavalcanti, Fabio Tosi, Matteo Poggi, Andrea Conti, Vladimir Zlokolica, <span class="me">Valerio Cambareri</span>, Stefano Mattoccia</p>
         <p class="venue">IROS, 2026</p>
+        <p class="summary">Renders a moving scene from new viewpoints given only video from one fixed camera, by training dynamic 3D Gaussians on extra views synthesized from estimated depth.</p>
         <p class="links"><a href="https://arxiv.org/abs/2609.32711">arxiv</a> <a href="https://github.com/ugoleone/ProDyGS">code</a></p>
       </div>
     </article>
@@ -46,6 +55,7 @@
         <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Conti_ToF-Splatting_Dense_SLAM_using_Sparse_Time-of-Flight_Depth_and_Multi-Frame_Integration_ICCV_2025_paper.html">ToF-Splatting: Dense SLAM using Sparse Time-of-Flight Depth and Multi-Frame Integration</a></h3>
         <p class="authors">Andrea Conti, Matteo Poggi, <span class="me">Valerio Cambareri</span>, Martin R. Oswald, Stefano Mattoccia</p>
         <p class="venue">ICCV, 2025</p>
+        <p class="summary">A Gaussian splatting SLAM pipeline designed for very sparse time-of-flight depth, which a multi-frame module turns into dense depth using color images and multi-view geometry.</p>
         <p class="links"><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Conti_ToF-Splatting_Dense_SLAM_using_Sparse_Time-of-Flight_Depth_and_Multi-Frame_Integration_ICCV_2025_paper.pdf">pdf</a> <a href="https://openaccess.thecvf.com/content/ICCV2025/supplemental/Conti_ToF-Splatting_Dense_SLAM_ICCV_2025_supplemental.pdf">supp</a> <a href="https://arxiv.org/abs/2504.16545">arxiv</a></p>
       </div>
     </article>
@@ -56,6 +66,7 @@
         <h3><a href="https://openaccess.thecvf.com/content/WACV2025/html/Cavalcanti_CabNIR_A_Benchmark_for_In-Vehicle_Infrared_Monocular_Depth_Estimation_WACV_2025_paper.html">CabNIR: A Benchmark for In-Vehicle Infrared Monocular Depth Estimation</a></h3>
         <p class="authors">Ugo Leone Cavalcanti, Matteo Poggi, Fabio Tosi, <span class="me">Valerio Cambareri</span>, Vladimir Zlokolica, Stefano Mattoccia</p>
         <p class="venue">WACV, 2025</p>
+        <p class="summary">A benchmark of over 41,000 near-infrared frames with ground-truth depth, recorded in 36 vehicles, for testing single-image depth estimation inside car cabins.</p>
         <p class="links"><a href="https://cabnir.github.io/">project</a> <a href="https://openaccess.thecvf.com/content/WACV2025/papers/Cavalcanti_CabNIR_A_Benchmark_for_In-Vehicle_Infrared_Monocular_Depth_Estimation_WACV_2025_paper.pdf">pdf</a> <a href="https://doi.org/10.1109/WACV61041.2025.00256">doi</a></p>
       </div>
     </article>
@@ -69,6 +80,7 @@
         <h3><a href="https://andreaconti.github.io/projects/depth_on_demand">Depth on Demand: Streaming Dense Depth from a Low Frame Rate Active Sensor</a></h3>
         <p class="authors">Andrea Conti, Matteo Poggi, <span class="me">Valerio Cambareri</span>, Stefano Mattoccia</p>
         <p class="venue">ECCV, 2024</p>
+        <p class="summary">Produces dense depth at the frame rate of a color camera by pairing it with a sparse depth sensor that runs at a lower frame rate, which reduces the energy the depth sensor needs.</p>
         <p class="links"><a href="https://andreaconti.github.io/projects/depth_on_demand">project</a> <a href="https://arxiv.org/abs/2409.08277">arxiv</a> <a href="https://github.com/andreaconti/depth-on-demand">code</a></p>
       </div>
     </article>
@@ -79,6 +91,7 @@
         <h3><a href="https://andreaconti.github.io/projects/range_agnostic_multi_view_depth">Range-Agnostic Multi-View Depth Estimation with Keyframe Selection</a></h3>
         <p class="authors">Andrea Conti, Matteo Poggi, <span class="me">Valerio Cambareri</span>, Stefano Mattoccia</p>
         <p class="venue">3DV, 2024</p>
+        <p class="summary">Estimates depth from multiple posed views without knowing the scene's depth range in advance, and indicates how useful each source view was for the prediction.</p>
         <p class="links"><a href="https://andreaconti.github.io/projects/range_agnostic_multi_view_depth">project</a> <a href="https://arxiv.org/abs/2401.14401">arxiv</a> <a href="https://github.com/andreaconti/ramdepth">code</a></p>
       </div>
     </article>
@@ -92,6 +105,7 @@
         <h3><a href="https://openaccess.thecvf.com/content/CVPR2022W/ECV/html/Jiang_A_Low_Memory_Footprint_Quantized_Neural_Network_for_Depth_Completion_CVPRW_2022_paper.html">A Low Memory Footprint Quantized Neural Network for Depth Completion of Very Sparse Time-of-Flight Depth Maps</a></h3>
         <p class="authors">Xiaowen Jiang, <span class="me">Valerio Cambareri</span>, Gianluca Agresti, Cynthia Ifeyinwa Ugwu, Adriano Simonetto, Fabien Cardinaux, Pietro Zanuttigh</p>
         <p class="venue">CVPR Workshops, 2022</p>
+        <p class="summary">A quantized encoder-decoder network that turns very sparse time-of-flight measurements into dense depth maps, with weights up to 14 times smaller than the floating-point model.</p>
         <p class="links"><a href="https://openaccess.thecvf.com/content/CVPR2022W/ECV/papers/Jiang_A_Low_Memory_Footprint_Quantized_Neural_Network_for_Depth_Completion_CVPRW_2022_paper.pdf">pdf</a> <a href="https://openaccess.thecvf.com/content/CVPR2022W/ECV/supplemental/Jiang_A_Low_Memory_CVPRW_2022_supplemental.pdf">supp</a> <a href="https://arxiv.org/abs/2205.12918">arxiv</a></p>
       </div>
     </article>
@@ -102,10 +116,11 @@
     <article class="pub">
       <div class="thumb"><img src="../images/fti-sampling.jpg" alt="" loading="lazy"></div>
       <div>
-        <h3><a href="https://arxiv.org/abs/1801.10432">A Variable Density Sampling Scheme for Compressive Fourier Transform Interferometry</a></h3>
+        <h3><a href="https://doi.org/10.1137/18M1214111">A Variable Density Sampling Scheme for Compressive Fourier Transform Interferometry</a></h3>
         <p class="authors">Amirafshar Moshtaghpour, Laurent Jacques, <span class="me">Valerio Cambareri</span>, P. Antoine, M. Roblin</p>
         <p class="venue">SIAM J. Imaging Sciences, 2019</p>
-        <p class="links"><a href="https://arxiv.org/abs/1801.10432">arxiv</a></p>
+        <p class="summary">Coded illumination schemes for hyperspectral Fourier transform interferometry that reduce the light exposure of biological specimens three- to ten-fold while keeping the spectral resolution.</p>
+        <p class="links"><a href="https://doi.org/10.1137/18M1214111">doi</a> <a href="https://arxiv.org/abs/1801.10432">arxiv</a></p>
       </div>
     </article>
     </section>
@@ -118,6 +133,7 @@
         <h3><a href="https://doi.org/10.1093/imaiai/iay004">Through the Haze: A Non-Convex Approach to Blind Gain Calibration for Linear Random Sensing Models</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Laurent Jacques</p>
         <p class="venue">Information and Inference, 2018</p>
+        <p class="summary">Recovers both a signal and the unknown gains of the sensors measuring it, without any calibration signal, and proves that gradient descent reaches the exact solution given enough random measurements.</p>
         <p class="links"><a href="https://doi.org/10.1093/imaiai/iay004">doi</a> <a href="https://arxiv.org/abs/1610.09028">arxiv</a></p>
       </div>
     </article>
@@ -128,6 +144,7 @@
         <h3><a href="https://doi.org/10.1109/TCI.2018.2864659">Multispectral Compressive Imaging Strategies Using Fabry–Pérot Filtered Sensors</a></h3>
         <p class="authors">Kévin Degraux, <span class="me">Valerio Cambareri</span>, Bert Geelen, Laurent Jacques, Gauthier Lafruit</p>
         <p class="venue">IEEE Trans. Computational Imaging, 2018</p>
+        <p class="summary">Compares two compressive architectures for multispectral cameras whose pixels carry Fabry–Pérot spectral filters, and gives guidelines on when each one performs best.</p>
         <p class="links"><a href="https://doi.org/10.1109/TCI.2018.2864659">doi</a> <a href="https://arxiv.org/abs/1802.02040">arxiv</a></p>
       </div>
     </article>
@@ -138,6 +155,7 @@
         <h3><a href="https://doi.org/10.1109/ISCAS.2018.8351486">Correlation-Aware Recovery of Compressible and Localized Signals</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span></p>
         <p class="venue">ISCAS, 2018</p>
+        <p class="summary">Improves compressed sensing recovery by using the signal's correlation matrix as side information, so that an image can be reconstructed from fewer measurements.</p>
         <p class="links"><a href="https://doi.org/10.1109/ISCAS.2018.8351486">doi</a></p>
       </div>
     </article>
@@ -148,6 +166,7 @@
         <h3><a href="https://doi.org/10.1007/978-3-319-61373-4">Adapted Compressed Sensing for Effective Hardware Implementations: A Design Flow for Signal-Level Optimization of Compressed Sensing Stages</a></h3>
         <p class="authors">Mauro Mangia, Fabio Pareschi, <span class="me">Valerio Cambareri</span>, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">Springer (book), 2018</p>
+        <p class="summary">A book on algorithmic methods and hardware implementations of compressed sensing, with a design flow that adapts the sensing stage to the signal being acquired.</p>
         <p class="links"><a href="https://doi.org/10.1007/978-3-319-61373-4">doi</a></p>
       </div>
     </article>
@@ -158,19 +177,22 @@
     <article class="pub">
       <div class="thumb"><div class="tile" aria-hidden="true"><span>IMA</span></div></div>
       <div>
-        <h3><a href="https://arxiv.org/abs/1607.00816">Time for Dithering: Fast and Quantized Random Embeddings via the Restricted Isometry Property</a></h3>
+        <h3><a href="https://doi.org/10.1093/imaiai/iax004">Time for Dithering: Fast and Quantized Random Embeddings via the Restricted Isometry Property</a></h3>
         <p class="authors">Laurent Jacques, <span class="me">Valerio Cambareri</span></p>
         <p class="venue">Information and Inference, 2017</p>
-        <p class="links"><a href="https://arxiv.org/abs/1607.00816">arxiv</a></p>
+        <p class="summary">Shows that fast linear maps satisfying the restricted isometry property still preserve distances after quantization, provided a random dither is added before quantizing.</p>
+        <p class="links"><a href="https://doi.org/10.1093/imaiai/iax004">doi</a> <a href="https://arxiv.org/abs/1607.00816">arxiv</a></p>
       </div>
     </article>
 
     <article class="pub">
       <div class="thumb"><div class="tile" aria-hidden="true"><span>TCAS-I</span></div></div>
       <div>
-        <h3>Rakeness-Based Design of Low-Complexity Compressed Sensing</h3>
+        <h3><a href="https://doi.org/10.1109/TCSI.2017.2649572">Rakeness-Based Design of Low-Complexity Compressed Sensing</a></h3>
         <p class="authors">Mauro Mangia, Fabio Pareschi, <span class="me">Valerio Cambareri</span>, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">IEEE Trans. Circuits and Systems I, 2017</p>
+        <p class="summary">A design flow for sparse sensing matrices that compress a signal using only a few signed sums per sample, and can skip some samples entirely to save power in the sensor node.</p>
+        <p class="links"><a href="https://doi.org/10.1109/TCSI.2017.2649572">doi</a></p>
       </div>
     </article>
 
@@ -180,6 +202,7 @@
         <h3><a href="https://doi.org/10.1109/ISIT.2017.8006705">A Greedy Blind Calibration Method for Compressed Sensing with Unknown Sensor Gains</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Amirafshar Moshtaghpour, Laurent Jacques</p>
         <p class="venue">ISIT, 2017</p>
+        <p class="summary">A greedy algorithm that recovers a sparse signal together with unknown sensor gains from a few snapshots taken with different random sensing patterns.</p>
         <p class="links"><a href="https://doi.org/10.1109/ISIT.2017.8006705">doi</a> <a href="https://arxiv.org/abs/1610.02851">arxiv</a></p>
       </div>
     </article>
@@ -190,6 +213,7 @@
         <h3><a href="https://doi.org/10.1109/SAMPTA.2017.8024364">The Rare Eclipse Problem on Tiles: Quantised Embeddings of Disjoint Convex Sets</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Chunlei Xu, Laurent Jacques</p>
         <p class="venue">SampTA, 2017</p>
+        <p class="summary">Gives conditions under which two disjoint convex sets stay separable after quantized random projection, so that signals from them can still be classified exactly.</p>
         <p class="links"><a href="https://doi.org/10.1109/SAMPTA.2017.8024364">doi</a> <a href="https://arxiv.org/abs/1702.04664">arxiv</a> <a href="https://github.com/VC86/QRE-QEP">code</a></p>
       </div>
     </article>
@@ -203,6 +227,7 @@
         <h3><a href="https://doi.org/10.1109/CoSeRa.2016.7745690">A Non-Convex Blind Calibration Method for Randomised Sensing Strategies</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Laurent Jacques</p>
         <p class="venue">CoSeRa, 2016</p>
+        <p class="summary">Treats blind calibration of sensor gains as a non-convex problem and shows that projected gradient descent converges to the global optimum given enough measurements.</p>
         <p class="links"><a href="https://doi.org/10.1109/CoSeRa.2016.7745690">doi</a> <a href="https://arxiv.org/abs/1605.02615">arxiv</a></p>
       </div>
     </article>
@@ -213,6 +238,7 @@
         <h3><a href="https://doi.org/10.1109/LSP.2015.2497543">Consistent Basis Pursuit for Signal and Matrix Estimates in Quantized Compressed Sensing</a></h3>
         <p class="authors">Amirafshar Moshtaghpour, Laurent Jacques, <span class="me">Valerio Cambareri</span>, Kévin Degraux, Christophe De Vleeschouwer</p>
         <p class="venue">IEEE Signal Processing Letters, 2016</p>
+        <p class="summary">Proves that a recovery method enforcing consistency with quantized measurements estimates sparse signals and low-rank matrices with an error that decays as more measurements are taken.</p>
         <p class="links"><a href="https://doi.org/10.1109/LSP.2015.2497543">doi</a> <a href="https://arxiv.org/abs/1507.08268">arxiv</a></p>
       </div>
     </article>
@@ -226,6 +252,7 @@
         <h3><a href="https://doi.org/10.1109/TIFS.2015.2450676">On Known-Plaintext Attacks to a Compressed Sensing-Based Encryption: A Quantitative Analysis</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Mauro Mangia, Fabio Pareschi, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">IEEE Trans. Information Forensics and Security, 2015</p>
+        <p class="summary">Quantifies the resistance of compressed sensing to known-plaintext attacks: so many encoding matrices match a given plaintext-ciphertext pair that the true one cannot be identified.</p>
         <p class="links"><a href="https://doi.org/10.1109/TIFS.2015.2450676">doi</a> <a href="https://arxiv.org/abs/1311.1363">arxiv</a></p>
       </div>
     </article>
@@ -236,6 +263,7 @@
         <h3><a href="https://doi.org/10.1109/TSP.2015.2407315">Low-Complexity Multiclass Encryption by Compressed Sensing</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Mauro Mangia, Fabio Pareschi, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">IEEE Trans. Signal Processing, 2015</p>
+        <p class="summary">An encryption scheme based on compressed sensing in which receivers of different classes decode the same measurements at different, provably bounded levels of quality.</p>
         <p class="links"><a href="https://doi.org/10.1109/TSP.2015.2407315">doi</a> <a href="https://arxiv.org/abs/1307.3360">arxiv</a></p>
       </div>
     </article>
@@ -246,6 +274,7 @@
         <h3><a href="https://doi.org/10.1109/LSP.2015.2428431">A Case Study in Low-Complexity ECG Signal Encoding: How Compressing is Compressed Sensing?</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Mauro Mangia, Fabio Pareschi, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">IEEE Signal Processing Letters, 2015</p>
+        <p class="summary">Uses compressed sensing as a lossy compressor for ECG signals whose encoder needs only a few fixed-point additions, and compares its code rates with conventional compression.</p>
         <p class="links"><a href="https://doi.org/10.1109/LSP.2015.2428431">doi</a></p>
       </div>
     </article>
@@ -256,6 +285,7 @@
         <h3><a href="https://doi.org/10.1109/TCSI.2015.2459555">A Soft-Defined Pulse Width Modulation Approach—Part I: Principles</a></h3>
         <p class="authors">Salvatore Caporale, Fabio Pareschi, <span class="me">Valerio Cambareri</span>, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">IEEE Trans. Circuits and Systems I, 2015</p>
+        <p class="summary">A mixed digital-analog way to generate pulse width modulation that reproduces ideal natural-sampling PWM while letting the average switching frequency be set flexibly.</p>
         <p class="links"><a href="https://doi.org/10.1109/TCSI.2015.2459555">doi</a></p>
       </div>
     </article>
@@ -266,6 +296,7 @@
         <h3><a href="https://doi.org/10.1109/TCSI.2015.2459556">A Soft-Defined Pulse Width Modulation Approach—Part II: System Modeling</a></h3>
         <p class="authors">Salvatore Caporale, Fabio Pareschi, <span class="me">Valerio Cambareri</span>, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">IEEE Trans. Circuits and Systems I, 2015</p>
+        <p class="summary">A system-level model of the soft-defined PWM scheme of Part I that predicts its dynamic range and non-linearity.</p>
         <p class="links"><a href="https://doi.org/10.1109/TCSI.2015.2459556">doi</a></p>
       </div>
     </article>
@@ -276,6 +307,7 @@
         <h3><a href="https://doi.org/10.1109/ICASSP.2015.7178652">Average Recovery Performances of Non-Perfectly Informed Compressed Sensing: With Applications to Multiclass Encryption</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Mauro Mangia, Fabio Pareschi, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">ICASSP, 2015</p>
+        <p class="summary">Estimates the average recovery quality of compressed sensing when the decoder knows the encoding matrix only imperfectly, as lower-class receivers do in multiclass encryption.</p>
         <p class="links"><a href="https://doi.org/10.1109/ICASSP.2015.7178652">doi</a></p>
       </div>
     </article>
@@ -283,19 +315,22 @@
     <article class="pub">
       <div class="thumb"><img src="../images/hyperspectral-inpainting.jpg" alt="" loading="lazy"></div>
       <div>
-        <h3><a href="https://arxiv.org/abs/1502.01853">Generalized Inpainting Method for Hyperspectral Image Acquisition</a></h3>
+        <h3><a href="https://doi.org/10.1109/ICIP.2015.7350811">Generalized Inpainting Method for Hyperspectral Image Acquisition</a></h3>
         <p class="authors">Kévin Degraux, <span class="me">Valerio Cambareri</span>, Laurent Jacques, Bert Geelen, Carolina Blanch, Gauthier Lafruit</p>
         <p class="venue">ICIP, 2015</p>
-        <p class="links"><a href="https://arxiv.org/abs/1502.01853">arxiv</a></p>
+        <p class="summary">Treats demosaicking and super-resolution for a snapshot hyperspectral sensor as a 3-D inpainting problem, and shows in simulation that a random arrangement of spectral filters beats a regular mosaic.</p>
+        <p class="links"><a href="https://doi.org/10.1109/ICIP.2015.7350811">doi</a> <a href="https://arxiv.org/abs/1502.01853">arxiv</a></p>
       </div>
     </article>
 
     <article class="pub">
       <div class="thumb"><div class="tile" aria-hidden="true"><span>Ph.D. thesis</span></div></div>
       <div>
-        <h3>Matrix Designs and Methods for Secure and Efficient Compressed Sensing</h3>
+        <h3><a href="https://doi.org/10.6092/unibo/amsdottorato/6998">Matrix Designs and Methods for Secure and Efficient Compressed Sensing</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span></p>
         <p class="venue">Ph.D. thesis, University of Bologna, 2015 (Doctor Europaeus; 2020 EURASIP Best PhD Award)</p>
+        <p class="summary">Modifies the random sensing matrices of compressed sensing to adapt them to signal statistics, to provide a lightweight form of encryption, and to build a multispectral imager.</p>
+        <p class="links"><a href="https://doi.org/10.6092/unibo/amsdottorato/6998">doi</a></p>
       </div>
     </article>
     </section>
@@ -308,6 +343,7 @@
         <h3><a href="https://doi.org/10.1109/ICASSP.2014.6854021">Maximum Entropy Hadamard Sensing of Sparse and Localized Signals</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">ICASSP, 2014</p>
+        <p class="summary">A maximum entropy criterion, with a fast evolutionary algorithm, for selecting Hadamard sensing matrices matched to sparse and localized signals such as ECG tracks.</p>
         <p class="links"><a href="https://doi.org/10.1109/ICASSP.2014.6854021">doi</a></p>
       </div>
     </article>
@@ -321,6 +357,7 @@
         <h3><a href="https://doi.org/10.1109/BioCAS.2013.6679663">Joint Analog-to-Information Conversion of Heterogeneous Biosignals</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Mauro Mangia, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">BioCAS, 2013</p>
+        <p class="summary">A compressed sensing protocol that jointly acquires the different signals of a body sensor network, needing fewer transmitted bits than acquiring each signal separately.</p>
         <p class="links"><a href="https://doi.org/10.1109/BioCAS.2013.6679663">doi</a></p>
       </div>
     </article>
@@ -331,6 +368,7 @@
         <h3><a href="https://doi.org/10.1109/ISCAS.2013.6572107">A Rakeness-Based Design Flow for Analog-to-Information Conversion by Compressive Sensing</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Mauro Mangia, Fabio Pareschi, Riccardo Rovatti, Gianluca Setti</p>
         <p class="venue">ISCAS, 2013</p>
+        <p class="summary">A simple design flow for compressed sensing matrices that exploits how a signal's energy is distributed, saving close to 50% of the measurements needed for reconstruction.</p>
         <p class="links"><a href="https://doi.org/10.1109/ISCAS.2013.6572107">doi</a></p>
       </div>
     </article>
@@ -341,11 +379,12 @@
         <h3><a href="https://doi.org/10.1109/ISCAS.2013.6572106">A Two-Class Information Concealing System Based on Compressed Sensing</a></h3>
         <p class="authors"><span class="me">Valerio Cambareri</span>, Javier Haboba, Fabio Pareschi, Riccardo Rovatti, Gianluca Setti, Kwok-Wo Wong</p>
         <p class="venue">ISCAS, 2013</p>
+        <p class="summary">Uses the random projections of compressed sensing to conceal information: first-class receivers recover the full signal, second-class receivers only a degraded version.</p>
         <p class="links"><a href="https://doi.org/10.1109/ISCAS.2013.6572106">doi</a></p>
       </div>
     </article>
     </section>
   </main>
-  <footer class="site-footer">© 2026 Valerio Cambareri</footer>
+  <footer class="site-footer">© 2027 Valerio Cambareri</footer>
 </body>
 </html>

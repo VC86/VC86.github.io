@@ -9,6 +9,14 @@
   <meta property="og:description" content="Valerio Cambareri: computational imaging, depth sensing and 3D vision. Principal Software Engineer at Sony Depthsensing Solutions, Brussels.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vc86.github.io/">
+  <meta property="og:image" content="https://vc86.github.io/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Valerio Cambareri, Principal Software Engineer at Sony Depthsensing Solutions">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -36,8 +44,8 @@
     </header>
 
     <div class="lede">
-      <p>I hold a Principal Software Engineer (and Member of Technical Staff) position at Sony Depthsensing Solutions, where I work in the AI &amp; Perception team on machine learning-based solutions to imaging and 3D sensing problems.</p>
-      <p>Since my Ph.D., my research focuses on computational imaging, i.e., the joint design of sensing systems and algorithms to achieve crisp, accurate, noise-free image and 3D scene reconstruction from few, noisy or indirect measurements, within the memory and compute budgets of real devices. My recent public-domain works revolve on depth estimation from either very sparse time-of-flight measurements, low frame rate active sensors, or monocular depth estimation; I also contributed to some research on 3D/4D Gaussian splatting. My earlier Ph.D. and postdoc research developed extensions of compressed sensing with applications to encryption at the physical layer, quantized random embeddings, blind sensor calibration and compressive multispectral imaging.</p>
+      <p>I work on machine learning for imaging and 3D sensing at Sony Depthsensing Solutions, where I am a Principal Software Engineer and Member of Technical Staff in the AI &amp; Perception team.</p>
+      <p>My research is in computational imaging: designing sensors and algorithms together, so that accurate images and 3D scenes can be reconstructed from few, noisy or indirect measurements. My recent published work is on depth estimation from very sparse time-of-flight sensors, low frame rate active sensors and single cameras, and on 3D and 4D Gaussian splatting. Before that, my Ph.D. and postdoc research extended compressed sensing to physical-layer encryption, quantized random embeddings, blind sensor calibration and compressive multispectral imaging. <a href="about/">More about me</a>.</p>
     </div>
 
     <section>
@@ -48,6 +56,7 @@
         <h3><a href="https://arxiv.org/abs/2609.32711">ProDyGS: Dynamic Gaussian Splatting from a Single Static Monocular Camera</a></h3>
         <p class="authors">Ugo Leone Cavalcanti, Fabio Tosi, Matteo Poggi, Andrea Conti, Vladimir Zlokolica, <span class="me">Valerio Cambareri</span>, Stefano Mattoccia</p>
         <p class="venue">IROS, 2026</p>
+        <p class="summary">Renders a moving scene from new viewpoints given only video from one fixed camera, by training dynamic 3D Gaussians on extra views synthesized from estimated depth.</p>
         <p class="links"><a href="https://arxiv.org/abs/2609.32711">arxiv</a> <a href="https://github.com/ugoleone/ProDyGS">code</a></p>
       </div>
     </article>
@@ -58,6 +67,7 @@
         <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Conti_ToF-Splatting_Dense_SLAM_using_Sparse_Time-of-Flight_Depth_and_Multi-Frame_Integration_ICCV_2025_paper.html">ToF-Splatting: Dense SLAM using Sparse Time-of-Flight Depth and Multi-Frame Integration</a></h3>
         <p class="authors">Andrea Conti, Matteo Poggi, <span class="me">Valerio Cambareri</span>, Martin R. Oswald, Stefano Mattoccia</p>
         <p class="venue">ICCV, 2025</p>
+        <p class="summary">A Gaussian splatting SLAM pipeline designed for very sparse time-of-flight depth, which a multi-frame module turns into dense depth using color images and multi-view geometry.</p>
         <p class="links"><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Conti_ToF-Splatting_Dense_SLAM_using_Sparse_Time-of-Flight_Depth_and_Multi-Frame_Integration_ICCV_2025_paper.pdf">pdf</a> <a href="https://openaccess.thecvf.com/content/ICCV2025/supplemental/Conti_ToF-Splatting_Dense_SLAM_ICCV_2025_supplemental.pdf">supp</a> <a href="https://arxiv.org/abs/2504.16545">arxiv</a></p>
       </div>
     </article>
@@ -68,6 +78,7 @@
         <h3><a href="https://openaccess.thecvf.com/content/WACV2025/html/Cavalcanti_CabNIR_A_Benchmark_for_In-Vehicle_Infrared_Monocular_Depth_Estimation_WACV_2025_paper.html">CabNIR: A Benchmark for In-Vehicle Infrared Monocular Depth Estimation</a></h3>
         <p class="authors">Ugo Leone Cavalcanti, Matteo Poggi, Fabio Tosi, <span class="me">Valerio Cambareri</span>, Vladimir Zlokolica, Stefano Mattoccia</p>
         <p class="venue">WACV, 2025</p>
+        <p class="summary">A benchmark of over 41,000 near-infrared frames with ground-truth depth, recorded in 36 vehicles, for testing single-image depth estimation inside car cabins.</p>
         <p class="links"><a href="https://cabnir.github.io/">project</a> <a href="https://openaccess.thecvf.com/content/WACV2025/papers/Cavalcanti_CabNIR_A_Benchmark_for_In-Vehicle_Infrared_Monocular_Depth_Estimation_WACV_2025_paper.pdf">pdf</a> <a href="https://doi.org/10.1109/WACV61041.2025.00256">doi</a></p>
       </div>
     </article>
@@ -78,6 +89,7 @@
         <h3><a href="https://andreaconti.github.io/projects/depth_on_demand">Depth on Demand: Streaming Dense Depth from a Low Frame Rate Active Sensor</a></h3>
         <p class="authors">Andrea Conti, Matteo Poggi, <span class="me">Valerio Cambareri</span>, Stefano Mattoccia</p>
         <p class="venue">ECCV, 2024</p>
+        <p class="summary">Produces dense depth at the frame rate of a color camera by pairing it with a sparse depth sensor that runs at a lower frame rate, which reduces the energy the depth sensor needs.</p>
         <p class="links"><a href="https://andreaconti.github.io/projects/depth_on_demand">project</a> <a href="https://arxiv.org/abs/2409.08277">arxiv</a> <a href="https://github.com/andreaconti/depth-on-demand">code</a></p>
       </div>
     </article>
@@ -88,52 +100,13 @@
         <h3><a href="https://andreaconti.github.io/projects/range_agnostic_multi_view_depth">Range-Agnostic Multi-View Depth Estimation with Keyframe Selection</a></h3>
         <p class="authors">Andrea Conti, Matteo Poggi, <span class="me">Valerio Cambareri</span>, Stefano Mattoccia</p>
         <p class="venue">3DV, 2024</p>
+        <p class="summary">Estimates depth from multiple posed views without knowing the scene's depth range in advance, and indicates how useful each source view was for the prediction.</p>
         <p class="links"><a href="https://andreaconti.github.io/projects/range_agnostic_multi_view_depth">project</a> <a href="https://arxiv.org/abs/2401.14401">arxiv</a> <a href="https://github.com/andreaconti/ramdepth">code</a></p>
-      </div>
-    </article>
-
-    <article class="pub">
-      <div class="thumb"><img src="images/sparse-tof-qnn.jpg" alt="" loading="lazy"></div>
-      <div>
-        <h3><a href="https://openaccess.thecvf.com/content/CVPR2022W/ECV/html/Jiang_A_Low_Memory_Footprint_Quantized_Neural_Network_for_Depth_Completion_CVPRW_2022_paper.html">A Low Memory Footprint Quantized Neural Network for Depth Completion of Very Sparse Time-of-Flight Depth Maps</a></h3>
-        <p class="authors">Xiaowen Jiang, <span class="me">Valerio Cambareri</span>, Gianluca Agresti, Cynthia Ifeyinwa Ugwu, Adriano Simonetto, Fabien Cardinaux, Pietro Zanuttigh</p>
-        <p class="venue">CVPR Workshops, 2022</p>
-        <p class="links"><a href="https://openaccess.thecvf.com/content/CVPR2022W/ECV/papers/Jiang_A_Low_Memory_Footprint_Quantized_Neural_Network_for_Depth_Completion_CVPRW_2022_paper.pdf">pdf</a> <a href="https://openaccess.thecvf.com/content/CVPR2022W/ECV/supplemental/Jiang_A_Low_Memory_CVPRW_2022_supplemental.pdf">supp</a> <a href="https://arxiv.org/abs/2205.12918">arxiv</a></p>
-      </div>
-    </article>
-
-    <article class="pub">
-      <div class="thumb"><img src="images/through-the-haze.jpg" alt="" loading="lazy"></div>
-      <div>
-        <h3><a href="https://doi.org/10.1093/imaiai/iay004">Through the Haze: A Non-Convex Approach to Blind Gain Calibration for Linear Random Sensing Models</a></h3>
-        <p class="authors"><span class="me">Valerio Cambareri</span>, Laurent Jacques</p>
-        <p class="venue">Information and Inference, 2018</p>
-        <p class="links"><a href="https://doi.org/10.1093/imaiai/iay004">doi</a> <a href="https://arxiv.org/abs/1610.09028">arxiv</a></p>
-      </div>
-    </article>
-
-    <article class="pub">
-      <div class="thumb"><img src="images/fabry-perot.jpg" alt="" loading="lazy"></div>
-      <div>
-        <h3><a href="https://doi.org/10.1109/TCI.2018.2864659">Multispectral Compressive Imaging Strategies Using Fabry–Pérot Filtered Sensors</a></h3>
-        <p class="authors">Kévin Degraux, <span class="me">Valerio Cambareri</span>, Bert Geelen, Laurent Jacques, Gauthier Lafruit</p>
-        <p class="venue">IEEE Trans. Computational Imaging, 2018</p>
-        <p class="links"><a href="https://doi.org/10.1109/TCI.2018.2864659">doi</a> <a href="https://arxiv.org/abs/1802.02040">arxiv</a></p>
-      </div>
-    </article>
-
-    <article class="pub">
-      <div class="thumb"><img src="images/multiclass-encryption.jpg" alt="" loading="lazy"></div>
-      <div>
-        <h3><a href="https://doi.org/10.1109/TSP.2015.2407315">Low-Complexity Multiclass Encryption by Compressed Sensing</a></h3>
-        <p class="authors"><span class="me">Valerio Cambareri</span>, Mauro Mangia, Fabio Pareschi, Riccardo Rovatti, Gianluca Setti</p>
-        <p class="venue">IEEE Trans. Signal Processing, 2015</p>
-        <p class="links"><a href="https://doi.org/10.1109/TSP.2015.2407315">doi</a> <a href="https://arxiv.org/abs/1307.3360">arxiv</a></p>
       </div>
     </article>
       <p class="more"><a href="publications/">All publications</a></p>
     </section>
   </main>
-  <footer class="site-footer">© 2026 Valerio Cambareri</footer>
+  <footer class="site-footer">© 2027 Valerio Cambareri</footer>
 </body>
 </html>

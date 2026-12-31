@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
   --paper: #ffffff;
   --ink: #16181d;
   --body: #2b2f36;
@@ -9,6 +9,20 @@
   --rule: #e8eaee;
   --tile: #f1f3f6;
   --sans: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Dark theme, following the visitor's system setting */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #111418;
+    --ink: #f1f3f6;
+    --body: #c8cdd5;
+    --muted: #8f97a3;
+    --link: #82b1f2;
+    --link-hover: #aecdf8;
+    --rule: #2a2f38;
+    --tile: #1b1f26;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -85,6 +99,7 @@ h2 { color: var(--ink); font-weight: 600; font-size: 1.3rem; letter-spacing: -0.
 .authors { margin: 0; font-size: 0.94rem; }
 .me { color: var(--ink); font-weight: 600; }
 .venue { margin: 0.15rem 0 0; font-size: 0.94rem; font-style: italic; color: var(--muted); }
+.summary { margin: 0.4rem 0 0; font-size: 0.94rem; max-width: 40rem; }
 .links { margin: 0.35rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.94rem; }
 .more { margin: 1rem 0 0; }
 .year h2 { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; margin-bottom: 0.25rem; }
